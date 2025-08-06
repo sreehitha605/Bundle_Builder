@@ -2,7 +2,7 @@
 
 This project is a simple bundle builder web application.
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Clone or download this repository.
 2. Open the `index.html` file in your code editor.
@@ -10,13 +10,13 @@ This project is a simple bundle builder web application.
 
 The project will open in your browser and be ready to use!
 
-## 📦 Features
+## Features
 
 - Add items to a bundle
 - Dynamic cart update
 - Real-time subtotal and discount calculations
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - HTML
 - CSS
